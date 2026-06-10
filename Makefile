@@ -1,6 +1,6 @@
 .PHONY: all build clean
 
-PACKAGE = artifactory_exporter
+PACKAGE = smokeping_prober
 IMAGE = ghcr.io/cloudox-org/cloudox-rpm-builder-alma:${VERSION}
 OUT_DIR = el${VERSION}
 
