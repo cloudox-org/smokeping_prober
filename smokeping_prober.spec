@@ -3,7 +3,7 @@
 %global group prometheus
 
 Name:    smokeping_prober
-Version: 0.11.0
+Version: 0.12.0
 Release: 1%{?dist}
 Summary: Smokeping-style prober for Prometheus.
 License: ASL 2.0
@@ -54,5 +54,7 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
+* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.0
+- Drop go.uber.org/automaxprocs now that Go 1.25 is required
 * Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 0.11.0
 - Initial packaging for the 0.11.0 branch
