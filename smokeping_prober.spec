@@ -4,8 +4,8 @@
 
 Name:    smokeping_prober
 Version: 0.12.0
-Release: 1%{?dist}
-Summary: Smokeping-style prober for Prometheus.
+Release: 2%{?dist}
+Summary: Smokeping-style prober for Prometheus
 License: ASL 2.0
 URL:     https://github.com/SuperQ/smokeping_prober
 
@@ -54,7 +54,10 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.0
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.0-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.0-1
 - Drop go.uber.org/automaxprocs now that Go 1.25 is required
-* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 0.11.0
+* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 0.11.0-1
 - Initial packaging for the 0.11.0 branch
