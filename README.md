@@ -2,7 +2,7 @@
 
 [![RPM builds for EL8, EL9 and EL10](https://github.com/cloudox-org/smokeping_prober/actions/workflows/rpm-build.yml/badge.svg?branch=main)](https://github.com/cloudox-org/smokeping_prober/actions/workflows/rpm-build.yml)
 
-Smokeping Prober RPM builds for EL8,EL9 and EL10
+Smokeping Prober RPM builds for EL8, EL9 and EL10
 
 RPM repo available here:
 
